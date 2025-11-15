@@ -1,0 +1,14 @@
+{
+	"name": "ft_nm",
+	"dockerComposeFile": ["docker-compose.yml"],
+	"service": "ft_nm",
+	"workspaceFolder": "/workspace",
+	"settings": {
+	  "terminal.integrated.shell.linux": "/bin/bash"
+	},
+	"extensions": [
+	  "ms-vscode.cpptools",
+	  "ms-vscode.cmake-tools"
+	]
+ }
+  

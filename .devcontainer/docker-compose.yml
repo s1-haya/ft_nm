@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  ft_nm:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    volumes:
+      - ../:/workspace
+    tty: true
