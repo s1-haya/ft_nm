@@ -1,0 +1,14 @@
+*
+
+!.gitignore
+!README.md
+!Makefile
+
+!src/
+!src/**
+
+!doc/
+!doc/**
+
+!.devcontainer/
+!.devcontainer/**
